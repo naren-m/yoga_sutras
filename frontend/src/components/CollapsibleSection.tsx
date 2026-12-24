@@ -24,28 +24,18 @@ export default function CollapsibleSection({
 }: CollapsibleSectionProps) {
   const [isOpen, setIsOpen] = useState(defaultOpen);
   const contentRef = useRef<HTMLDivElement>(null);
-  const [height, setHeight] = useState<number | 'auto'>('auto');
+  const [contentHeight, setContentHeight] = useState<number | 'auto'>('auto');
+  const height = isOpen ? contentHeight : 0;
 
-  // Measure content height for smooth animation
+  // Track the content's height so opening and closing can animate. The observer
+  // also fires once on observe(), and again when children change (data loads).
   useEffect(() => {
-    if (contentRef.current) {
-      const contentHeight = contentRef.current.scrollHeight;
-      setHeight(isOpen ? contentHeight : 0);
-    }
-  }, [isOpen, children]);
-
-  // Update height when children change (e.g., data loads)
-  useEffect(() => {
-    if (isOpen && contentRef.current) {
-      const observer = new ResizeObserver(() => {
-        if (contentRef.current) {
-          setHeight(contentRef.current.scrollHeight);
-        }
-      });
-      observer.observe(contentRef.current);
-      return () => observer.disconnect();
-    }
-  }, [isOpen]);
+    const content = contentRef.current;
+    if (!content) return;
+    const observer = new ResizeObserver(() => setContentHeight(content.scrollHeight));
+    observer.observe(content);
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <section className="mb-3">
