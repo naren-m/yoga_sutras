@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import DailySutra from '../components/DailySutra';
 import { PADAS } from '../types';
 
 export default function HomePage() {
@@ -60,25 +61,7 @@ export default function HomePage() {
         </ul>
       </section>
 
-      {/* Famous sutra preview */}
-      <section className="bg-white rounded-xl p-6 shadow-sm">
-        <h3 className="text-lg font-semibold text-amber-900 mb-4">Featured Sutra</h3>
-        <blockquote className="border-l-4 border-amber-400 pl-4">
-          <p className="text-2xl font-serif text-amber-900 mb-2">योगश्चित्तवृत्तिनिरोधः</p>
-          <p className="text-amber-700 italic mb-2">yogaś-citta-vṛtti-nirodhaḥ</p>
-          <p className="text-gray-600">
-            Yoga is the cessation of the fluctuations of the mind.
-          </p>
-          <footer className="mt-3">
-            <Link
-              to="/pada/samadhi-pada/sutra/2"
-              className="text-amber-600 hover:text-amber-800 text-sm font-medium"
-            >
-              — Sutra 1.2 →
-            </Link>
-          </footer>
-        </blockquote>
-      </section>
+      <DailySutra />
     </div>
   );
 }
