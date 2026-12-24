@@ -29,6 +29,7 @@ if [ ! -d frontend/node_modules ]; then
 fi
 
 run "backend tests" backend "$PY" -m pytest tests/ -q
+run "frontend lint" frontend npm run -s lint
 run "frontend types and build" frontend npm run -s build
 
 if [ ${#failed[@]} -gt 0 ]; then
