@@ -19,7 +19,18 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 
 # Copy requirements and install dependencies
 COPY backend/requirements.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+# sanskrit-analyzer is in a private repo. The deploy pipeline passes a read-only
+# token as the BuildKit secret gh_token, which exists only during this step and
+# never lands in a layer. To build by hand:
+#   GH_TOKEN=$(gh auth token) docker build --secret id=gh_token,env=GH_TOKEN \
+#     -f docker/Dockerfile.backend .
+RUN --mount=type=secret,id=gh_token,required=false \
+    if [ -s /run/secrets/gh_token ]; then \
+        export GIT_CONFIG_COUNT=1 \
+               GIT_CONFIG_KEY_0="url.https://x-access-token:$(cat /run/secrets/gh_token)@github.com/.insteadOf" \
+               GIT_CONFIG_VALUE_0="https://github.com/"; \
+    fi && \
+    pip install --no-cache-dir -r requirements.txt
 
 # Copy the backend application code
 COPY backend/ .
