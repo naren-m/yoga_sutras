@@ -1,0 +1,734 @@
+{
+  "1.1": {
+    "gloss": [
+      {
+        "word": "atha",
+        "sense": "now"
+      },
+      {
+        "word": "yoga",
+        "sense": "yoga"
+      },
+      {
+        "word": "anuśāsanam",
+        "sense": "teaching, instruction"
+      }
+    ],
+    "pointers": "None in this sutra.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.1",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.1",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.1",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "yes",
+      "note": "Atha, \"now\": Vyasa takes it to mark the start of the topic. Others also hear \"now, after preparation\". The meaning keeps the plain \"now\"."
+    }
+  },
+  "1.2": {
+    "gloss": [
+      {
+        "word": "yogaḥ",
+        "sense": "yoga"
+      },
+      {
+        "word": "citta",
+        "sense": "mind in the widest sense"
+      },
+      {
+        "word": "vṛtti",
+        "sense": "activity or state of the mind"
+      },
+      {
+        "word": "nirodhaḥ",
+        "sense": "stilling, restraint, cessation"
+      }
+    ],
+    "pointers": "None in this sutra.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.2",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.2",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.2",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "yes",
+      "note": "The sutra does not say \"all\" vrittis. Vyasa says this is on purpose, so that yoga with an object still in mind also counts."
+    }
+  },
+  "1.3": {
+    "gloss": [
+      {
+        "word": "tadā",
+        "sense": "then"
+      },
+      {
+        "word": "draṣṭuḥ",
+        "sense": "of the seer"
+      },
+      {
+        "word": "svarūpe",
+        "sense": "in its own nature, its own form"
+      },
+      {
+        "word": "avasthānam",
+        "sense": "resting, abiding"
+      }
+    ],
+    "pointers": "\"Then\" (tadā) refers to the stilling of the vrittis in 1.2. \"Its own\" (sva) refers to the seer.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.3",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.3",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.3",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "no",
+      "note": ""
+    }
+  },
+  "1.4": {
+    "gloss": [
+      {
+        "word": "vṛtti",
+        "sense": "activity or state of the mind"
+      },
+      {
+        "word": "sārūpyam",
+        "sense": "sameness of form"
+      },
+      {
+        "word": "itaratra",
+        "sense": "at other times, otherwise"
+      }
+    ],
+    "pointers": "\"At other times\" (itaratra) means whenever the state in 1.3 is absent. The unstated subject is the seer from 1.3. \"Seems\" is added: Vyasa and Vachaspati explain the sameness as apparent, not real.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.4",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.4",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.4",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "no",
+      "note": ""
+    }
+  },
+  "1.5": {
+    "gloss": [
+      {
+        "word": "vṛttayaḥ",
+        "sense": "activities or states of the mind"
+      },
+      {
+        "word": "pañcatayyaḥ",
+        "sense": "fivefold, of five kinds"
+      },
+      {
+        "word": "kliṣṭa",
+        "sense": "tied to the kleshas, the root troubles"
+      },
+      {
+        "word": "akliṣṭāḥ",
+        "sense": "not tied to the kleshas"
+      }
+    ],
+    "pointers": "None in this sutra.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.5",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.5",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.5",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "yes",
+      "note": "Vyasa explains klishta as \"caused by the kleshas\", while some translate the pair as \"painful\" and \"not painful\". Some editions print two separate words, klishtah aklishtah."
+    }
+  },
+  "1.6": {
+    "gloss": [
+      {
+        "word": "pramāṇa",
+        "sense": "valid way of knowing"
+      },
+      {
+        "word": "viparyaya",
+        "sense": "error, mistaken knowledge"
+      },
+      {
+        "word": "vikalpa",
+        "sense": "an idea resting on words, with no matching thing"
+      },
+      {
+        "word": "nidrā",
+        "sense": "sleep"
+      },
+      {
+        "word": "smṛtayaḥ",
+        "sense": "memories, memory"
+      }
+    ],
+    "pointers": "No pronoun. The unstated subject is the five kinds of vrittis from 1.5.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.6",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.6",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.6",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "no",
+      "note": ""
+    }
+  },
+  "1.7": {
+    "gloss": [
+      {
+        "word": "pratyakṣa",
+        "sense": "direct perception"
+      },
+      {
+        "word": "anumāna",
+        "sense": "inference"
+      },
+      {
+        "word": "āgamāḥ",
+        "sense": "trustworthy testimony"
+      },
+      {
+        "word": "pramāṇāni",
+        "sense": "valid ways of knowing"
+      }
+    ],
+    "pointers": "None in this sutra.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.7",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.7",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.7",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "no",
+      "note": ""
+    }
+  },
+  "1.8": {
+    "gloss": [
+      {
+        "word": "viparyayaḥ",
+        "sense": "error"
+      },
+      {
+        "word": "mithyā",
+        "sense": "false"
+      },
+      {
+        "word": "jñānam",
+        "sense": "knowledge"
+      },
+      {
+        "word": "a",
+        "sense": "not"
+      },
+      {
+        "word": "tad",
+        "sense": "that, the thing itself"
+      },
+      {
+        "word": "rūpa",
+        "sense": "form"
+      },
+      {
+        "word": "pratiṣṭham",
+        "sense": "resting on, based on"
+      }
+    ],
+    "pointers": "\"That\" (tad, inside atadrūpa) refers to the thing the false knowledge is about.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.8",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.8",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.8",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "no",
+      "note": ""
+    }
+  },
+  "1.9": {
+    "gloss": [
+      {
+        "word": "śabda",
+        "sense": "word"
+      },
+      {
+        "word": "jñāna",
+        "sense": "knowledge"
+      },
+      {
+        "word": "anupātī",
+        "sense": "following from"
+      },
+      {
+        "word": "vastu",
+        "sense": "actual thing"
+      },
+      {
+        "word": "śūnyaḥ",
+        "sense": "empty of, without"
+      },
+      {
+        "word": "vikalpaḥ",
+        "sense": "an idea resting on words, with no matching thing"
+      }
+    ],
+    "pointers": "None in this sutra.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.9",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.9",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.9",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "yes",
+      "note": "Most take shabda-jnana as \"knowledge from words\". Woods reads \"perceptions or words\". Both agree that no matching thing exists."
+    }
+  },
+  "1.10": {
+    "gloss": [
+      {
+        "word": "abhāva",
+        "sense": "absence"
+      },
+      {
+        "word": "pratyaya",
+        "sense": "cause, or idea or experience (readings differ)"
+      },
+      {
+        "word": "ālambanā",
+        "sense": "having as its support"
+      },
+      {
+        "word": "vṛttiḥ",
+        "sense": "activity or state of the mind"
+      },
+      {
+        "word": "nidrā",
+        "sense": "sleep"
+      }
+    ],
+    "pointers": "None in this sutra.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.10",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.10",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.10",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "yes",
+      "note": "Pratyaya can mean \"cause\" (sleep rests on what causes the absence, a heaviness called tamas) or \"idea, experience\" (sleep rests on the experience of absence)."
+    }
+  },
+  "1.11": {
+    "gloss": [
+      {
+        "word": "anubhūta",
+        "sense": "experienced"
+      },
+      {
+        "word": "viṣaya",
+        "sense": "object, thing"
+      },
+      {
+        "word": "asampramoṣaḥ",
+        "sense": "not slipping away, not being stolen"
+      },
+      {
+        "word": "smṛtiḥ",
+        "sense": "memory"
+      }
+    ],
+    "pointers": "None in this sutra.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.11",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.11",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.11",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "yes",
+      "note": "Asampramosha is read as \"not slipping away\", or, by Vachaspati and Woods, as \"adding nothing that was not experienced\". Spelling: we keep m (sampra), where GRETIL prints anusvara (saṃpra), and both are correct."
+    }
+  },
+  "1.12": {
+    "gloss": [
+      {
+        "word": "abhyāsa",
+        "sense": "practice"
+      },
+      {
+        "word": "vairāgyābhyām",
+        "sense": "and by vairagya, no longer thirsting (the ending means \"by both\")"
+      },
+      {
+        "word": "tad",
+        "sense": "of them, those"
+      },
+      {
+        "word": "nirodhaḥ",
+        "sense": "stilling, restraint, cessation"
+      }
+    ],
+    "pointers": "\"They\" (tad, inside tannirodhaḥ) refers to the vrittis described in 1.5 to 1.11.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.12",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.12",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.12",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "no",
+      "note": ""
+    }
+  },
+  "1.13": {
+    "gloss": [
+      {
+        "word": "tatra",
+        "sense": "there, of these, in that"
+      },
+      {
+        "word": "sthitau",
+        "sense": "toward steadiness"
+      },
+      {
+        "word": "yatnaḥ",
+        "sense": "effort"
+      },
+      {
+        "word": "abhyāsaḥ",
+        "sense": "practice"
+      }
+    ],
+    "pointers": "\"Of these two\" (tatra) refers to practice and vairagya in 1.12. The steadiness is that of the mind (citta), as Vyasa says.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.13",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.13",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.13",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "yes",
+      "note": "Tatra can mean \"of these two\", as here, or \"in that stilled state\", as Woods has it. Either way, practice is effort toward steadiness."
+    }
+  },
+  "1.14": {
+    "gloss": [
+      {
+        "word": "saḥ",
+        "sense": "it, that"
+      },
+      {
+        "word": "tu",
+        "sense": "but, and"
+      },
+      {
+        "word": "dīrgha",
+        "sense": "long"
+      },
+      {
+        "word": "kāla",
+        "sense": "time"
+      },
+      {
+        "word": "nairantarya",
+        "sense": "without a break"
+      },
+      {
+        "word": "satkāra",
+        "sense": "sincere care, respect"
+      },
+      {
+        "word": "āsevitaḥ",
+        "sense": "kept up, cultivated"
+      },
+      {
+        "word": "dṛḍha",
+        "sense": "firm"
+      },
+      {
+        "word": "bhūmiḥ",
+        "sense": "ground"
+      }
+    ],
+    "pointers": "\"It\" (saḥ) refers to practice (abhyāsa) in 1.13.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.14",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.14",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.14",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "no",
+      "note": ""
+    }
+  },
+  "1.15": {
+    "gloss": [
+      {
+        "word": "dṛṣṭa",
+        "sense": "seen"
+      },
+      {
+        "word": "ānuśravika",
+        "sense": "heard about, known from scripture"
+      },
+      {
+        "word": "viṣaya",
+        "sense": "object, thing"
+      },
+      {
+        "word": "vitṛṣṇasya",
+        "sense": "of one who no longer thirsts"
+      },
+      {
+        "word": "vaśīkāra",
+        "sense": "mastery"
+      },
+      {
+        "word": "saṃjñā",
+        "sense": "name, or consciousness (readings differ)"
+      },
+      {
+        "word": "vairāgyam",
+        "sense": "vairagya, no longer thirsting"
+      }
+    ],
+    "pointers": "No pronoun. \"A person\" is the one described by vitṛṣṇasya, \"of one who no longer thirsts\".",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.15",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.15",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.15",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "yes",
+      "note": "Vashikara-samjna can mean \"what is called mastery\" or \"the consciousness of being master\", as Woods has it. The meaning says only \"mastery\"."
+    }
+  },
+  "1.16": {
+    "gloss": [
+      {
+        "word": "tat",
+        "sense": "that"
+      },
+      {
+        "word": "param",
+        "sense": "higher, highest"
+      },
+      {
+        "word": "puruṣa",
+        "sense": "the seer, pure awareness"
+      },
+      {
+        "word": "khyāteḥ",
+        "sense": "from clear knowledge"
+      },
+      {
+        "word": "guṇa",
+        "sense": "the three strands of nature"
+      },
+      {
+        "word": "vaitṛṣṇyam",
+        "sense": "no longer thirsting"
+      }
+    ],
+    "pointers": "\"That\" (tat) refers to vairagya in 1.15.",
+    "sources": [
+      {
+        "name": "Woods 1914, with Vyasa's commentary",
+        "ref": "1.16",
+        "url": "https://archive.org/details/yogasystemofpata00wooduoft"
+      },
+      {
+        "name": "Vyasa's commentary in Sanskrit, Wikisource",
+        "ref": "1.16",
+        "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A4%BE%E0%A4%A4%E0%A4%9E%E0%A5%8D%E0%A4%9C%E0%A4%B2%E0%A4%AF%E0%A5%8B%E0%A4%97%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%E0%A4%A8%E0%A4%AE%E0%A5%8D_-_%E0%A4%B5%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B8%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A4%B8%E0%A4%AE%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7"
+      },
+      {
+        "name": "Vivekananda, Raja Yoga, Wikisource",
+        "ref": "1.16",
+        "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_1/Raja-Yoga/Patanjali%27s_Yoga_Aphorisms_-_Concentration:_Its_Spiritual_Uses"
+      }
+    ],
+    "readingsDiffer": {
+      "answer": "no",
+      "note": ""
+    }
+  }
+}

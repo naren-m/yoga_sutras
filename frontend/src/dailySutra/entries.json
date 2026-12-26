@@ -1,0 +1,138 @@
+{
+  "startDate": "2026-12-24",
+  "entries": [
+    {
+      "slug": "1.1",
+      "devanagari": "अथ योगानुशासनम्",
+      "iast": "atha yogānuśāsanam",
+      "meaning": "Now the teaching of yoga begins.",
+      "context": "The text begins here, and the next sutra says what yoga is.",
+      "approved": true
+    },
+    {
+      "slug": "1.2",
+      "devanagari": "योगश्चित्तवृत्तिनिरोधः",
+      "iast": "yogaś cittavṛttinirodhaḥ",
+      "meaning": "Yoga is the stilling and restraint of the vrittis of the citta. Citta is the mind in the widest sense, and vrittis are its activities and states.",
+      "context": "This is Patanjali's own definition of yoga, the subject he announced in the first sutra.",
+      "approved": true
+    },
+    {
+      "slug": "1.3",
+      "devanagari": "तदा द्रष्टुः स्वरूपेऽवस्थानम्",
+      "iast": "tadā draṣṭuḥ svarūpe 'vasthānam",
+      "meaning": "Then the seer rests in its own nature. The seer is pure awareness, which is aware of the mind but is not the mind.",
+      "context": "\"Then\" means when the vrittis, the mind's activities and states, have been stilled.",
+      "approved": true
+    },
+    {
+      "slug": "1.4",
+      "devanagari": "वृत्तिसारूप्यमितरत्र",
+      "iast": "vṛttisārūpyam itaratra",
+      "meaning": "At other times, the seer seems to take the same form as the vrittis, the mind's activities and states.",
+      "context": "The sutra before this: when the mind's activity is stilled and held, the seer rests in its own nature. This one: the rest of the time, the seer seems to take the shape of whatever the mind is doing.",
+      "approved": true
+    },
+    {
+      "slug": "1.5",
+      "devanagari": "वृत्तयः पञ्चतय्यः क्लिष्टाक्लिष्टाः",
+      "iast": "vṛttayaḥ pañcatayyaḥ kliṣṭākliṣṭāḥ",
+      "meaning": "The vrittis, the mind's activities and states, are of five kinds. They can be tied to the kleshas, root troubles such as ignorance and craving, or not tied to them.",
+      "context": "The next sutra names the five kinds.",
+      "approved": true
+    },
+    {
+      "slug": "1.6",
+      "devanagari": "प्रमाणविपर्ययविकल्पनिद्रास्मृतयः",
+      "iast": "pramāṇaviparyayavikalpanidrāsmṛtayaḥ",
+      "meaning": "The five are valid ways of knowing, error, ideas that rest only on words, sleep and memory.",
+      "context": "This names the five kinds of vrittis, the mind's activities and states. The next five sutras explain them one by one.",
+      "approved": true
+    },
+    {
+      "slug": "1.7",
+      "devanagari": "प्रत्यक्षानुमानागमाः प्रमाणानि",
+      "iast": "pratyakṣānumānāgamāḥ pramāṇāni",
+      "meaning": "The valid ways of knowing are direct perception, inference and trustworthy testimony. We meet a thing directly, work it out from evidence, or learn it from a reliable source.",
+      "context": "Pramana, valid ways of knowing, is one of five kinds of vrittis, the mind's activities and states.",
+      "example": "You see rain falling. Or you find the streets, roofs and trees all wet, and work out that it rained. Or a friend you trust tells you that it rained.",
+      "approved": true
+    },
+    {
+      "slug": "1.8",
+      "devanagari": "विपर्ययो मिथ्याज्ञानमतद्रूपप्रतिष्ठम्",
+      "iast": "viparyayo mithyājñānam atadrūpapratiṣṭham",
+      "meaning": "Error is false knowledge. It does not rest on the true form of the thing it is about.",
+      "context": "Viparyaya, or error, is one of five kinds of vrittis, the mind's activities and states.",
+      "example": "You wave at a friend across the street. When the person comes closer, you see that it is a stranger.",
+      "approved": true
+    },
+    {
+      "slug": "1.9",
+      "devanagari": "शब्दज्ञानानुपाती वस्तुशून्यो विकल्पः",
+      "iast": "śabdajñānānupātī vastuśūnyo vikalpaḥ",
+      "meaning": "Vikalpa is an idea that follows from knowing words, with no actual thing that matches it.",
+      "context": "Vikalpa is one of five kinds of vrittis, the mind's activities and states. It is counted separately from error.",
+      "example": "You say, \"There is a hole in my sock.\" Everyone understands you, but the hole is not a thing. It is only a place where the sock is missing.",
+      "approved": true
+    },
+    {
+      "slug": "1.10",
+      "devanagari": "अभावप्रत्ययालम्बना वृत्तिर्निद्रा",
+      "iast": "abhāvapratyayālambanā vṛttir nidrā",
+      "meaning": "Sleep is the vritti, or state of the mind, that rests on the blankness left when waking and dreaming stop. Even then, sleep is still a state of the mind.",
+      "context": "Nidra, or sleep, is one of five kinds of vrittis, the mind's activities and states. Here it means deep sleep.",
+      "example": "You wake up with no dream to tell. Still, you can say whether your sleep was heavy or restful.",
+      "approved": true
+    },
+    {
+      "slug": "1.11",
+      "devanagari": "अनुभूतविषयासम्प्रमोषः स्मृतिः",
+      "iast": "anubhūtaviṣayāsampramoṣaḥ smṛtiḥ",
+      "meaning": "Memory is the mind keeping hold of something it has already experienced, without letting it slip away.",
+      "context": "Smriti, or memory, is the last of the five kinds of vrittis, the mind's activities and states.",
+      "example": "You smell fresh bread, and a kitchen you knew years ago comes back to you.",
+      "approved": true
+    },
+    {
+      "slug": "1.12",
+      "devanagari": "अभ्यासवैराग्याभ्यां तन्निरोधः",
+      "iast": "abhyāsavairāgyābhyāṃ tannirodhaḥ",
+      "meaning": "They are stilled and restrained through practice and vairagya. Vairagya means no longer thirsting for things seen or heard about.",
+      "context": "\"They\" are the vrittis, the mind's activities and states. The last few sutras described their five kinds.",
+      "approved": true
+    },
+    {
+      "slug": "1.13",
+      "devanagari": "तत्र स्थितौ यत्नोऽभ्यासः",
+      "iast": "tatra sthitau yatno 'bhyāsaḥ",
+      "meaning": "Of these two, practice is the effort to keep the mind steady.",
+      "context": "The two are practice and vairagya, no longer thirsting. Together they still the vrittis, the mind's activities and states.",
+      "approved": true
+    },
+    {
+      "slug": "1.14",
+      "devanagari": "स तु दीर्घकालनैरन्तर्यसत्कारासेवितो दृढभूमिः",
+      "iast": "sa tu dīrghakālanairantaryasatkārāsevito dṛḍhabhūmiḥ",
+      "meaning": "It becomes firmly grounded when a person keeps it up for a long time, without a break, and with sincere care.",
+      "context": "\"It\" is practice, the effort to keep the mind steady.",
+      "approved": true
+    },
+    {
+      "slug": "1.15",
+      "devanagari": "दृष्टानुश्रविकविषयवितृष्णस्य वशीकारसंज्ञा वैराग्यम्",
+      "iast": "dṛṣṭānuśravikaviṣayavitṛṣṇasya vaśīkārasaṃjñā vairāgyam",
+      "meaning": "Vairagya is the mastery that belongs to a person who no longer thirsts for things seen or heard about. Here, \"heard about\" means promised by scripture, such as heaven.",
+      "context": "Vairagya is the second of the two means of stilling the vrittis, the mind's activities and states. The first is practice.",
+      "approved": true
+    },
+    {
+      "slug": "1.16",
+      "devanagari": "तत्परं पुरुषख्यातेर्गुणवैतृष्ण्यम्",
+      "iast": "tat paraṃ puruṣakhyāter guṇavaitṛṣṇyam",
+      "meaning": "The higher vairagya comes from clearly knowing purusha, the seer, which is pure awareness. Then a person no longer thirsts even for the gunas, the three strands that make up all of nature.",
+      "context": "The sutra before this described vairagya, no longer thirsting for things seen or heard about. This one describes its higher form.",
+      "approved": true
+    }
+  ]
+}
